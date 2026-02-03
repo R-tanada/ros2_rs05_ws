@@ -1,0 +1,35 @@
+running egg_info
+creating ../../build/test_hello/test_hello.egg-info
+writing ../../build/test_hello/test_hello.egg-info/PKG-INFO
+writing dependency_links to ../../build/test_hello/test_hello.egg-info/dependency_links.txt
+writing entry points to ../../build/test_hello/test_hello.egg-info/entry_points.txt
+writing requirements to ../../build/test_hello/test_hello.egg-info/requires.txt
+writing top-level names to ../../build/test_hello/test_hello.egg-info/top_level.txt
+writing manifest file '../../build/test_hello/test_hello.egg-info/SOURCES.txt'
+reading manifest file '../../build/test_hello/test_hello.egg-info/SOURCES.txt'
+writing manifest file '../../build/test_hello/test_hello.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_hello/build
+creating /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_hello/build/lib
+creating /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_hello/build/lib/test_hello
+copying test_hello/hello_node.py -> /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_hello/build/lib/test_hello
+copying test_hello/__init__.py -> /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_hello/build/lib/test_hello
+running install
+running install_lib
+creating /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_hello/lib/python3.12/site-packages/test_hello
+copying /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_hello/build/lib/test_hello/hello_node.py -> /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_hello/lib/python3.12/site-packages/test_hello
+copying /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_hello/build/lib/test_hello/__init__.py -> /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_hello/lib/python3.12/site-packages/test_hello
+byte-compiling /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_hello/lib/python3.12/site-packages/test_hello/hello_node.py to hello_node.cpython-312.pyc
+byte-compiling /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_hello/lib/python3.12/site-packages/test_hello/__init__.py to __init__.cpython-312.pyc
+running install_data
+creating /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_hello/share/ament_index
+creating /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_hello/share/ament_index/resource_index
+creating /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_hello/share/ament_index/resource_index/packages
+copying resource/test_hello -> /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_hello/share/ament_index/resource_index/packages
+copying package.xml -> /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_hello/share/test_hello
+running install_egg_info
+Copying ../../build/test_hello/test_hello.egg-info to /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_hello/lib/python3.12/site-packages/test_hello-0.0.0-py3.12.egg-info
+running install_scripts
+Installing test_hello script to /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_hello/lib/test_hello
+writing list of installed files to '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_hello/install.log'

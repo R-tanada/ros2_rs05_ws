@@ -1,0 +1,21 @@
+[1.870s] Invoking command in '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/src/test_hello': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_hello/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_hello/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/test_hello build --build-base /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_hello/build install --record /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_hello/install.log --single-version-externally-managed install_data
+[2.369s] running egg_info
+[2.406s] writing ../../build/test_hello/test_hello.egg-info/PKG-INFO
+[2.407s] writing dependency_links to ../../build/test_hello/test_hello.egg-info/dependency_links.txt
+[2.407s] writing entry points to ../../build/test_hello/test_hello.egg-info/entry_points.txt
+[2.407s] writing requirements to ../../build/test_hello/test_hello.egg-info/requires.txt
+[2.408s] writing top-level names to ../../build/test_hello/test_hello.egg-info/top_level.txt
+[2.484s] reading manifest file '../../build/test_hello/test_hello.egg-info/SOURCES.txt'
+[2.485s] writing manifest file '../../build/test_hello/test_hello.egg-info/SOURCES.txt'
+[2.486s] running build
+[2.486s] running build_py
+[2.486s] running install
+[2.502s] running install_lib
+[2.540s] running install_data
+[2.541s] running install_egg_info
+[2.581s] removing '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_hello/lib/python3.12/site-packages/test_hello-0.0.0-py3.12.egg-info' (and everything under it)
+[2.582s] Copying ../../build/test_hello/test_hello.egg-info to /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_hello/lib/python3.12/site-packages/test_hello-0.0.0-py3.12.egg-info
+[2.584s] running install_scripts
+[2.903s] Installing test_hello_pub script to /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_hello/lib/test_hello
+[2.904s] writing list of installed files to '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_hello/install.log'
+[3.002s] Invoked command in '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/src/test_hello' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_hello/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_hello/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/test_hello build --build-base /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_hello/build install --record /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_hello/install.log --single-version-externally-managed install_data

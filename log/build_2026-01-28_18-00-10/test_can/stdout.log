@@ -1,0 +1,35 @@
+running egg_info
+creating ../../build/test_can/test_can.egg-info
+writing ../../build/test_can/test_can.egg-info/PKG-INFO
+writing dependency_links to ../../build/test_can/test_can.egg-info/dependency_links.txt
+writing entry points to ../../build/test_can/test_can.egg-info/entry_points.txt
+writing requirements to ../../build/test_can/test_can.egg-info/requires.txt
+writing top-level names to ../../build/test_can/test_can.egg-info/top_level.txt
+writing manifest file '../../build/test_can/test_can.egg-info/SOURCES.txt'
+reading manifest file '../../build/test_can/test_can.egg-info/SOURCES.txt'
+writing manifest file '../../build/test_can/test_can.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_can/build
+creating /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_can/build/lib
+creating /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_can/build/lib/test_can
+copying test_can/__init__.py -> /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_can/build/lib/test_can
+copying test_can/test_can.py -> /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_can/build/lib/test_can
+running install
+running install_lib
+creating /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can/lib/python3.12/site-packages/test_can
+copying /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_can/build/lib/test_can/__init__.py -> /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can/lib/python3.12/site-packages/test_can
+copying /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_can/build/lib/test_can/test_can.py -> /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can/lib/python3.12/site-packages/test_can
+byte-compiling /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can/lib/python3.12/site-packages/test_can/__init__.py to __init__.cpython-312.pyc
+byte-compiling /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can/lib/python3.12/site-packages/test_can/test_can.py to test_can.cpython-312.pyc
+running install_data
+creating /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can/share/ament_index
+creating /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can/share/ament_index/resource_index
+creating /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can/share/ament_index/resource_index/packages
+copying resource/test_can -> /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can/share/ament_index/resource_index/packages
+copying package.xml -> /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can/share/test_can
+running install_egg_info
+Copying ../../build/test_can/test_can.egg-info to /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can/lib/python3.12/site-packages/test_can-0.0.0-py3.12.egg-info
+running install_scripts
+Installing test_can script to /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can/lib/test_can
+writing list of installed files to '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_can/install.log'

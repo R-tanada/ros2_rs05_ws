@@ -1,0 +1,2 @@
+[console_scripts]
+test_hello_pub = test_hello.hello_node_pub:main

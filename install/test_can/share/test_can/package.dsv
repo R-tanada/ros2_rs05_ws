@@ -1,0 +1,6 @@
+source;share/test_can/hook/pythonpath.ps1
+source;share/test_can/hook/pythonpath.dsv
+source;share/test_can/hook/pythonpath.sh
+source;share/test_can/hook/ament_prefix_path.ps1
+source;share/test_can/hook/ament_prefix_path.dsv
+source;share/test_can/hook/ament_prefix_path.sh

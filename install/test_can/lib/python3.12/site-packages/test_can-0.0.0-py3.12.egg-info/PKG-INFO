@@ -1,0 +1,8 @@
+Metadata-Version: 2.1
+Name: test-can
+Version: 0.0.0
+Summary: TODO: Package description
+Maintainer: ryohei
+Maintainer-email: r.tanada.550@nitech.jp
+License: TODO: License declaration
+Provides-Extra: test

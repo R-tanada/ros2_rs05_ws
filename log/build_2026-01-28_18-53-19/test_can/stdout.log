@@ -1,0 +1,23 @@
+running egg_info
+writing ../../build/test_can/test_can.egg-info/PKG-INFO
+writing dependency_links to ../../build/test_can/test_can.egg-info/dependency_links.txt
+writing entry points to ../../build/test_can/test_can.egg-info/entry_points.txt
+writing requirements to ../../build/test_can/test_can.egg-info/requires.txt
+writing top-level names to ../../build/test_can/test_can.egg-info/top_level.txt
+reading manifest file '../../build/test_can/test_can.egg-info/SOURCES.txt'
+writing manifest file '../../build/test_can/test_can.egg-info/SOURCES.txt'
+running build
+running build_py
+copying test_can/can_pub.py -> /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_can/build/lib/test_can
+running install
+running install_lib
+copying /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_can/build/lib/test_can/can_pub.py -> /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can/lib/python3.12/site-packages/test_can
+byte-compiling /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can/lib/python3.12/site-packages/test_can/can_pub.py to can_pub.cpython-312.pyc
+running install_data
+running install_egg_info
+removing '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can/lib/python3.12/site-packages/test_can-0.0.0-py3.12.egg-info' (and everything under it)
+Copying ../../build/test_can/test_can.egg-info to /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can/lib/python3.12/site-packages/test_can-0.0.0-py3.12.egg-info
+running install_scripts
+Installing can_pub script to /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can/lib/test_can
+Installing can_sub script to /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can/lib/test_can
+writing list of installed files to '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_can/install.log'

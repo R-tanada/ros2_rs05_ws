@@ -1,0 +1,177 @@
+[0.186s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.186s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x77ae8a1a0140>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x77ae8a2c4350>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x77ae8a2c4350>>, mixin_verb=('build',))
+[0.248s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.248s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.249s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.249s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.249s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.249s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.249s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.290s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.291s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.292s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/test_can) by extensions ['ignore', 'ignore_ament_install']
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/test_can) by extension 'ignore'
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/test_can) by extension 'ignore_ament_install'
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/test_can) by extensions ['colcon_pkg']
+[0.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/test_can) by extension 'colcon_pkg'
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(src/test_can) by extensions ['colcon_meta']
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(src/test_can) by extension 'colcon_meta'
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(src/test_can) by extensions ['ros']
+[0.294s] Level 1:colcon.colcon_core.package_identification:_identify(src/test_can) by extension 'ros'
+[0.297s] DEBUG:colcon.colcon_core.package_identification:Package 'src/test_can' with type 'ros.ament_python' and name 'test_can'
+[0.297s] Level 1:colcon.colcon_core.package_identification:_identify(src/test_hello) by extensions ['ignore', 'ignore_ament_install']
+[0.297s] Level 1:colcon.colcon_core.package_identification:_identify(src/test_hello) by extension 'ignore'
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(src/test_hello) by extension 'ignore_ament_install'
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(src/test_hello) by extensions ['colcon_pkg']
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(src/test_hello) by extension 'colcon_pkg'
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(src/test_hello) by extensions ['colcon_meta']
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(src/test_hello) by extension 'colcon_meta'
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(src/test_hello) by extensions ['ros']
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(src/test_hello) by extension 'ros'
+[0.299s] DEBUG:colcon.colcon_core.package_identification:Package 'src/test_hello' with type 'ros.ament_python' and name 'test_hello'
+[0.299s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.299s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.299s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.299s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.299s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.330s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.330s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.333s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 2 installed packages in /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install
+[0.335s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 285 installed packages in /opt/ros/jazzy
+[0.336s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.413s] Level 5:colcon.colcon_core.verb:set package 'test_can' build argument 'cmake_args' from command line to 'None'
+[0.413s] Level 5:colcon.colcon_core.verb:set package 'test_can' build argument 'cmake_target' from command line to 'None'
+[0.413s] Level 5:colcon.colcon_core.verb:set package 'test_can' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.413s] Level 5:colcon.colcon_core.verb:set package 'test_can' build argument 'cmake_clean_cache' from command line to 'False'
+[0.413s] Level 5:colcon.colcon_core.verb:set package 'test_can' build argument 'cmake_clean_first' from command line to 'False'
+[0.413s] Level 5:colcon.colcon_core.verb:set package 'test_can' build argument 'cmake_force_configure' from command line to 'False'
+[0.413s] Level 5:colcon.colcon_core.verb:set package 'test_can' build argument 'ament_cmake_args' from command line to 'None'
+[0.413s] Level 5:colcon.colcon_core.verb:set package 'test_can' build argument 'catkin_cmake_args' from command line to 'None'
+[0.414s] Level 5:colcon.colcon_core.verb:set package 'test_can' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.414s] DEBUG:colcon.colcon_core.verb:Building package 'test_can' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_can', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can', 'merge_install': False, 'path': '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/src/test_can', 'symlink_install': False, 'test_result_base': None}
+[0.414s] Level 5:colcon.colcon_core.verb:set package 'test_hello' build argument 'cmake_args' from command line to 'None'
+[0.414s] Level 5:colcon.colcon_core.verb:set package 'test_hello' build argument 'cmake_target' from command line to 'None'
+[0.414s] Level 5:colcon.colcon_core.verb:set package 'test_hello' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.414s] Level 5:colcon.colcon_core.verb:set package 'test_hello' build argument 'cmake_clean_cache' from command line to 'False'
+[0.414s] Level 5:colcon.colcon_core.verb:set package 'test_hello' build argument 'cmake_clean_first' from command line to 'False'
+[0.414s] Level 5:colcon.colcon_core.verb:set package 'test_hello' build argument 'cmake_force_configure' from command line to 'False'
+[0.414s] Level 5:colcon.colcon_core.verb:set package 'test_hello' build argument 'ament_cmake_args' from command line to 'None'
+[0.414s] Level 5:colcon.colcon_core.verb:set package 'test_hello' build argument 'catkin_cmake_args' from command line to 'None'
+[0.414s] Level 5:colcon.colcon_core.verb:set package 'test_hello' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.414s] DEBUG:colcon.colcon_core.verb:Building package 'test_hello' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_hello', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_hello', 'merge_install': False, 'path': '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/src/test_hello', 'symlink_install': False, 'test_result_base': None}
+[0.415s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.416s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.416s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/src/test_can' with build type 'ament_python'
+[0.416s] Level 1:colcon.colcon_core.shell:create_environment_hook('test_can', 'ament_prefix_path')
+[0.419s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.420s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can/share/test_can/hook/ament_prefix_path.ps1'
+[0.421s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can/share/test_can/hook/ament_prefix_path.dsv'
+[0.421s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can/share/test_can/hook/ament_prefix_path.sh'
+[0.422s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.422s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.428s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/src/test_hello' with build type 'ament_python'
+[0.428s] Level 1:colcon.colcon_core.shell:create_environment_hook('test_hello', 'ament_prefix_path')
+[0.428s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_hello/share/test_hello/hook/ament_prefix_path.ps1'
+[0.429s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_hello/share/test_hello/hook/ament_prefix_path.dsv'
+[0.430s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_hello/share/test_hello/hook/ament_prefix_path.sh'
+[0.430s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.431s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.830s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/src/test_can'
+[0.831s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.831s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.233s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/src/test_hello'
+[1.233s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.233s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.326s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/src/test_hello': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_hello/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_hello/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/test_hello build --build-base /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_hello/build install --record /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_hello/install.log --single-version-externally-managed install_data
+[2.336s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/src/test_can': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_can/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/test_can build --build-base /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_can/build install --record /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_can/install.log --single-version-externally-managed install_data
+[3.381s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/src/test_can' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_can/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/test_can build --build-base /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_can/build install --record /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_can/install.log --single-version-externally-managed install_data
+[3.386s] Level 1:colcon.colcon_core.environment:checking '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can' for CMake module files
+[3.387s] Level 1:colcon.colcon_core.environment:checking '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can' for CMake config files
+[3.388s] Level 1:colcon.colcon_core.environment:checking '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can/lib'
+[3.388s] Level 1:colcon.colcon_core.environment:checking '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can/bin'
+[3.389s] Level 1:colcon.colcon_core.environment:checking '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can/lib/pkgconfig/test_can.pc'
+[3.389s] Level 1:colcon.colcon_core.environment:checking '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can/lib/python3.12/site-packages'
+[3.389s] Level 1:colcon.colcon_core.shell:create_environment_hook('test_can', 'pythonpath')
+[3.390s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can/share/test_can/hook/pythonpath.ps1'
+[3.391s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can/share/test_can/hook/pythonpath.dsv'
+[3.391s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can/share/test_can/hook/pythonpath.sh'
+[3.393s] Level 1:colcon.colcon_core.environment:checking '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can/bin'
+[3.393s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(test_can)
+[3.393s] INFO:colcon.colcon_core.shell:Creating package script '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can/share/test_can/package.ps1'
+[3.395s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can/share/test_can/package.dsv'
+[3.396s] INFO:colcon.colcon_core.shell:Creating package script '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can/share/test_can/package.sh'
+[3.397s] INFO:colcon.colcon_core.shell:Creating package script '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can/share/test_can/package.bash'
+[3.398s] INFO:colcon.colcon_core.shell:Creating package script '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can/share/test_can/package.zsh'
+[3.399s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can/share/colcon-core/packages/test_can)
+[3.484s] Level 1:colcon.colcon_core.environment:checking '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_hello' for CMake module files
+[3.486s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/src/test_hello' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_hello/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_hello/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/test_hello build --build-base /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_hello/build install --record /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_hello/install.log --single-version-externally-managed install_data
+[3.487s] Level 1:colcon.colcon_core.environment:checking '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_hello' for CMake config files
+[3.489s] Level 1:colcon.colcon_core.environment:checking '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_hello/lib'
+[3.489s] Level 1:colcon.colcon_core.environment:checking '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_hello/bin'
+[3.489s] Level 1:colcon.colcon_core.environment:checking '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_hello/lib/pkgconfig/test_hello.pc'
+[3.490s] Level 1:colcon.colcon_core.environment:checking '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_hello/lib/python3.12/site-packages'
+[3.490s] Level 1:colcon.colcon_core.shell:create_environment_hook('test_hello', 'pythonpath')
+[3.491s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_hello/share/test_hello/hook/pythonpath.ps1'
+[3.492s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_hello/share/test_hello/hook/pythonpath.dsv'
+[3.493s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_hello/share/test_hello/hook/pythonpath.sh'
+[3.494s] Level 1:colcon.colcon_core.environment:checking '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_hello/bin'
+[3.495s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(test_hello)
+[3.495s] INFO:colcon.colcon_core.shell:Creating package script '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_hello/share/test_hello/package.ps1'
+[3.496s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_hello/share/test_hello/package.dsv'
+[3.497s] INFO:colcon.colcon_core.shell:Creating package script '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_hello/share/test_hello/package.sh'
+[3.498s] INFO:colcon.colcon_core.shell:Creating package script '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_hello/share/test_hello/package.bash'
+[3.499s] INFO:colcon.colcon_core.shell:Creating package script '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_hello/share/test_hello/package.zsh'
+[3.500s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_hello/share/colcon-core/packages/test_hello)
+[3.500s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[3.501s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[3.501s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[3.501s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[3.512s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[3.513s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[3.513s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[3.542s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[3.542s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/local_setup.ps1'
+[3.544s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/_local_setup_util_ps1.py'
+[3.546s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/setup.ps1'
+[3.549s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/local_setup.sh'
+[3.550s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/_local_setup_util_sh.py'
+[3.551s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/setup.sh'
+[3.554s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/local_setup.bash'
+[3.555s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/setup.bash'
+[3.557s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/local_setup.zsh'
+[3.558s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/setup.zsh'

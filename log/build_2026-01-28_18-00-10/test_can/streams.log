@@ -1,0 +1,37 @@
+[1.977s] Invoking command in '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/src/test_can': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_can/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/test_can build --build-base /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_can/build install --record /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_can/install.log --single-version-externally-managed install_data
+[2.479s] running egg_info
+[2.480s] creating ../../build/test_can/test_can.egg-info
+[2.516s] writing ../../build/test_can/test_can.egg-info/PKG-INFO
+[2.517s] writing dependency_links to ../../build/test_can/test_can.egg-info/dependency_links.txt
+[2.517s] writing entry points to ../../build/test_can/test_can.egg-info/entry_points.txt
+[2.517s] writing requirements to ../../build/test_can/test_can.egg-info/requires.txt
+[2.518s] writing top-level names to ../../build/test_can/test_can.egg-info/top_level.txt
+[2.518s] writing manifest file '../../build/test_can/test_can.egg-info/SOURCES.txt'
+[2.589s] reading manifest file '../../build/test_can/test_can.egg-info/SOURCES.txt'
+[2.590s] writing manifest file '../../build/test_can/test_can.egg-info/SOURCES.txt'
+[2.590s] running build
+[2.591s] running build_py
+[2.591s] creating /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_can/build
+[2.591s] creating /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_can/build/lib
+[2.591s] creating /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_can/build/lib/test_can
+[2.592s] copying test_can/__init__.py -> /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_can/build/lib/test_can
+[2.592s] copying test_can/test_can.py -> /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_can/build/lib/test_can
+[2.592s] running install
+[2.602s] running install_lib
+[2.638s] creating /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can/lib/python3.12/site-packages/test_can
+[2.638s] copying /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_can/build/lib/test_can/__init__.py -> /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can/lib/python3.12/site-packages/test_can
+[2.639s] copying /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_can/build/lib/test_can/test_can.py -> /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can/lib/python3.12/site-packages/test_can
+[2.640s] byte-compiling /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can/lib/python3.12/site-packages/test_can/__init__.py to __init__.cpython-312.pyc
+[2.640s] byte-compiling /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can/lib/python3.12/site-packages/test_can/test_can.py to test_can.cpython-312.pyc
+[2.642s] running install_data
+[2.642s] creating /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can/share/ament_index
+[2.643s] creating /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can/share/ament_index/resource_index
+[2.643s] creating /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can/share/ament_index/resource_index/packages
+[2.643s] copying resource/test_can -> /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can/share/ament_index/resource_index/packages
+[2.644s] copying package.xml -> /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can/share/test_can
+[2.644s] running install_egg_info
+[2.689s] Copying ../../build/test_can/test_can.egg-info to /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can/lib/python3.12/site-packages/test_can-0.0.0-py3.12.egg-info
+[2.691s] running install_scripts
+[3.008s] Installing test_can script to /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can/lib/test_can
+[3.009s] writing list of installed files to '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_can/install.log'
+[3.067s] Invoked command in '/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/src/test_can' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_can/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/install/test_can/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/test_can build --build-base /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_can/build install --record /home/ryohei/ドキュメント/GitHub/ros2_rs05_ws/build/test_can/install.log --single-version-externally-managed install_data
